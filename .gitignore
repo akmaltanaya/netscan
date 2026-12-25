@@ -1,0 +1,23 @@
+# Build output
+dist/
+build/
+bin/
+obj/
+
+# Android
+*.iml
+.gradle/
+local.properties
+*.jks
+*.keystore
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Rilis biner (dikirim via GitHub Releases)
+*.apk
+*.exe
